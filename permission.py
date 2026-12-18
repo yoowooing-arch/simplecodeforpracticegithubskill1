@@ -1,3 +1,4 @@
+#allow to get in or not it's up to your age.
 user_name = input("Enter your full name: ")
 age = int(input("Enter your age: "))
 
